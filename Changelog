@@ -1,163 +1,30 @@
-New Modules
-Scaffold (Player)
+# &#55FFFF&lLumen Update
 
-Rotation-first block placement: block is placed with the rotation the server already has, pitch searched against the exact reported position, placement queued before the flying packet.
-Fixed early flags: RotationPlace, PositionPlace, MultiPlace, AirLiquidPlace, AimModulo360, GroundSpoof.
-Modes: Normal, Telly. Rotations: Strict / None.
-Settings: Movement Correction (moveFix), Sprint, KillAura (aura can keep working while scaffolding; otherwise it stands down), Tower + Tower Mode (Vanilla / Hypixel – fast-fall algorithm), KeepY, Visual Rotations, Silent Swing.
-Diagonal / tower gap handling: fills the intermediate cell that has a clickable face when the target cell has none.
-Movement Correction remaps WASD so you travel where the camera points while the flying packet carries the scaffold yaw (fixed the mirrored-direction bug).
+## &#4286F5Flux Style
+&a+&r ClickGUI mode
+&a+&r ArrayList mode
+&a+&r TargetHUD mode
+&a+&r Watermark mode
+&a+&r TabGUI mode
 
-Fucker (Player)
+## &#CC4DC6Exhibition Style
+&a+&r ClickGUI mode
+&a+&r ArrayList mode
+&a+&r TargetHUD mode
+&a+&r Watermark mode
+&a+&r TabGUI mode
 
-Finds nearest bed and breaks it with silent rotation lock + movement correction. Fully registered in ModuleManager.
-Modes: Normal, Hypixel (reaches beds through walls via block-local raytrace, no line-of-sight filter; breaks any covering block first).
-Block outline + live break-percentage counter (billboarded).
-Settings: Mode, Range, Rotations, Movement Correction, Swing, Outline, Color.
-Hooked with AutoTool for instant best-tool swap when breaking beds.
+## &eHUD
+&a+&r Minecraft font option
 
-InventoryCleaner (Player)
+## &eMain Menu
+&a+&r Changelog window in the top left
+&a+&r Scroll it with the mouse wheel
+&a+&r Color codes for changelog text
 
-Drops junk and keeps the best of each useful item, one window-click per tick on randomised delay.
-Settings: Min/Max Delay, Open Inv Only, Drop Trash, Clean Dupes, Auto Armor, Sort Hotbar (best sword/pickaxe/axe/bow/food/blocks into fixed hotbar layout), Simulate Inv (background clean without GUI, pairs with InventoryMove).
+## &6Changes
+&e*&r The client is now called &#55FFFF&lLumen
+&e*&r Blink Boost now speeds up the game timer instead of boosting your movement speed
 
-InventoryMove (Movement)
-
-Keep walking while inventory/container is open.
-Modes: Normal, Hypixel (freezes movement for 10 ticks after a window click).
-Settings: Mode, ClickGUI (move while ClickGUI open), Allow Rotating (arrow keys turn view in GUI).
-
-NoJumpDelay (Player)
-
-Removes vanilla jump cooldown (pins jumpTicks to 0).
-
-AutoHypixel (Player)
-
-AutoGG: says “gg” on Duels / SkyWars / BedWars end lines.
-AutoPlay: requeues into fresh SkyWars or BedWars after the current game.
-Guarded to Hypixel servers; 15 s cooldown so it only fires once per game.
-Settings ordered Game / Skywars Mode / Bedwars Mode first so they stay on-screen.
-
-BackTrack (Combat)
-
-Holds KillAura target’s incoming position packets (relative move / teleport / head look) so it can be hit at its slightly older real position; releases on hurt, out of range, timeout, or target hurt.
-Red ESP box at the tracked position.
-Settings: Range, Delay, ESP.
-
-LongJump (Movement)
-
-Normal: much longer/faster jump (boosted height + maintained air speed).
-Hypixel: if fireball in hotbar, silently look straight down (packet only – camera never moves), launch fireball downward, then restore real rotation. Auto Disable turns module off after launch; notification when no fireball found.
-Settings: Mode, Speed, Height, Auto Disable.
-Fixed packet ordering so look-down reaches the server before fireball placement.
-
-ChestStealer (Player)
-
-Randomized Min/Max delays, automatic title checking to avoid server menus, auto-close when empty.
-InvMove option keeps movement keys live while a chest is open.
-
-BlockCounter (Render)
-
-HUD element tracking bridging blocks.
-Simple mode + Modern mode (3D block preview, rounded outlines, smooth percentage bar).
-Only renders while Scaffold is enabled.
-
-AutoTool (Combat)
-
-Automatically switches to best mining tool or weapon (accounts for Sharpness/Efficiency).
-Hooked into Fucker for instant swap on beds.
-
-NoFov (Render)
-
-Prevents FOV shifts from speed modules or sprinting.
-
-Module Changes
-KillAura
-
-MoveFix Mode: Strict (brute-force correction) and Chill (octant strafe fix).
-AutoBlock: added Hypixel mode – block state machine (blockTick 0/1 cycle, swap/interact-attack, attackDelayMS, AutoBlock CPS, per-cycle blink).
-Hypixel AutoBlock is a fake block: real server-side (packets) but client only shows the block animation (no real item-use, no client slowdown). Driven by Client.fakeBlocking + getItemInUseCount override.
-Visual AutoBlock: client-side block pose only (no server block) at normal CPS. AutoBlock CPS only affects Hypixel mode.
-Warning notification “Hypixel AutoBlock likely BANS!” when selected with KillAura active.
-
-NoSlow
-
-Hypixel mode: bounces held slot to a random slot and back on Swap Delay cadence to reset Hypixel’s blocking slowdown. Added Swap Delay setting.
-
-ChestStealer
-
-InvMove option (see above).
-
-Patcher
-
-Stands down entirely while Scaffold is enabled (was fighting Scaffold’s sprint handling).
-
-Ambience
-
-Now actually works: getCelestialAngle / getMoonPhase / getCurrentMoonPhaseFactor read through getWorldTime, so custom time drives sun position, sky colour, fog, and light.
-
-Client Infrastructure
-
-BlinkManager (net/berry/blink/BlinkManager.java): Packet-delay manager. Features request blink by key; outgoing packets queued and released in order when last key clears. Hooked at NetHandlerPlayClient.addToSendQueue.
-Movement-correction plumbing (Client + Entity.moveFlying): Client.movefix / serverYaw / serverPitch reset each tick. Entity.moveFlying runs local physics off spoofed yaw when movefix is armed. Shared by Scaffold, KillAura, Fucker.
-Fake block (Client.fakeBlocking + EntityPlayer.getItemInUseCount): Local player renders block pose without real item-use.
-Incoming-packet hooks (NetHandlerPlayClient):
-Window-click → InventoryMove.onWindowClick (Hypixel freeze timing)
-Chat → AutoHypixel.onChat (game-end detection)
-Entity move / teleport / head-look → BackTrack.handleIncoming
-
-Third-person fake rotations (RendererLivingEntity): Scaffold Visual Rotations shows the sent rotation on the local player model (interpolated) without moving the camera.
-
-UI & HUD Improvements
-TargetHUD
-
-Multiple styles (Simple and Detailed).
-Full drag-and-drop support (drag the dummy inside ClickGUI).
-Healthbar colour dynamically syncs with ClickGUI Theme Color.
-Fixed instanceof CompactGUI → ClickGUI.
-Fixed cast-precedence bug on health-bar drawRect calls.
-
-BlockCounter
-
-Same instanceof CompactGUI → ClickGUI compile fix.
-Only renders while Scaffold is enabled.
-
-TabGUI
-
-Fixed auto-opening to Combat tab: Enter (which also opens chat) no longer expands the menu; expand is Right arrow only.
-
-ClickGUI (ModuleButton)
-
-Removed gray active-mode text from module rows (kept only in HUD arraylist) to declutter the panel.
-
-Notifications (HUD)
-
-Completely overhauled visual design.
-Drop shadows + smooth opacity fading (in/out).
-Sleek time-remaining progress bar flush to the bottom edge.
-Removed the blocky left colour bar.
-Notification box now sizes to its text width (long messages no longer run off-screen).
-
-System & Commands
-Config System
-
-Revamped to save to Berry/configs/<name>.json.
-Commands: .config save/load/create/list/openfolder.
-
-New Commands
-
-.t <module> – fast shortcut for .toggle.
-.username – prints in-game name to chat and copies it to clipboard.
-
-Alt Manager
-
-Fixed “No active subscription” / 403 Forbidden Cloudflare block by spoofing a modern browser User-Agent.
-
-FPS Bug Fix
-
-Patched launch capped at 10 FPS due to corrupted settings.
-
-Combat & Movement Core
-
-Core combat and movement module logic implemented.
-Specific modes configured (Vanilla AutoBlock, JumpReset, etc.).
+## &cFixes
+&c*&r Fixed the thin lines between ClickGUI rows

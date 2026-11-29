@@ -1,30 +1,94 @@
 # &#55FFFF&lLumen Update
 
 ## &#4286F5Flux Style
-&a+&r ClickGUI mode
+&a+&r ClickGUI mode with category icons
 &a+&r ArrayList mode
 &a+&r TargetHUD mode
 &a+&r Watermark mode
 &a+&r TabGUI mode
+&a+&r Animation modes
 
 ## &#CC4DC6Exhibition Style
-&a+&r ClickGUI mode
+&a+&r ClickGUI mode with category icons
 &a+&r ArrayList mode
 &a+&r TargetHUD mode
 &a+&r Watermark mode
 &a+&r TabGUI mode
+&e*&r ArrayList and TabGUI follow your HUD colors, including Rainbow and Gradient
+
+## &#BA46C8Old Flux Style
+&a+&r Classic Flux ClickGUI with one column per category
+&a+&r Color picker and new buttons, checkboxes and sliders
+&a+&r Same size at every GUI scale
+&a+&r Notification style
+
+## &dClickGUI
+&a+&r OG Dropdown mode
+&c*&r Mode and settings now save after a restart
 
 ## &eHUD
 &a+&r Minecraft font option
+&a+&r .clientname adds your own text to the watermark
 
 ## &eMain Menu
 &a+&r Changelog window in the top left
 &a+&r Scroll it with the mouse wheel
 &a+&r Color codes for changelog text
+&a+&r Backup changelog if the download fails
+&a+&r Status row in the bottom left
+&a+&r Menu music with an on/off button
+&a+&r Lumen logo
+
+## &bScripting &7(WIP)
+&a+&r JavaScript modules with their own settings
+&a+&r Scripts tab in the ClickGUI
+&a+&r .scripts folder, reload and list
+&a+&r Example script and API guide
+&e*&r Only run scripts you trust
+
+## &aAutoPlay
+&e*&r AutoHypixel is now called AutoPlay
+&a+&r Rewound and Hypixel modes
+&a+&r Says gg for each kill
+&a+&r Queues the next SkyWars game when one player is left
+&a+&r BedWars queue options
+
+## &9Movement
+&a+&r Jesus with Basic, Dolphin and AAC modes
+&a+&r HighJump with Rewound mode, which launches during long falls
+&e*&r Blink Boost now speeds up the game timer instead of boosting your movement speed
+&e*&r Rewound Blink now slows down like normal Rewound
+&e*&r Rewound Airwalk is slightly faster with no launch damage
+&c-&r Fly blink chat messages
+
+## &bScaffold
+&e*&r New Hypixel tower
+&e*&r New Rewound tower
+&a+&r Tower No Stop option for ConstantMotion
+
+## &5Player
+&e*&r Funnies is now a fake Watchdog visit that only you can see
+&a+&r InventoryCleaner potion limits
+&e*&r Disabler Rewound mode now has a short flight and damage packets
+&a+&r Disabler debug option
+
+## &3Render
+&a+&r DamageCounter module
+&c-&r Reverse, Vanilla, Fixed, Spin, Screw, Poke and Swong animations
+
+## &2Configs
+&a+&r .config load rewound and .config load hypixel
+&a+&r .config list shows your configs and the online ones
+
+## &bOther
+&a+&r Lumen launcher for Windows
+&a+&r ViaVersion, ViaBackwards and ViaRewind
 
 ## &6Changes
 &e*&r The client is now called &#55FFFF&lLumen
-&e*&r Blink Boost now speeds up the game timer instead of boosting your movement speed
 
 ## &cFixes
+&c*&r AntiVoid fix for getting stuck hanging in the void
 &c*&r Fixed the thin lines between ClickGUI rows
+&c*&r Fixed SafeWalk stopping view bobbing and footstep sounds
+&c*&r Fixed eating being cancelled by inventory and slot switching

@@ -20,7 +20,7 @@
 &a+&r Classic Flux ClickGUI with one column per category
 &a+&r Color picker and new buttons, checkboxes and sliders
 &a+&r Same size at every GUI scale
-&a+&r Notification style
+&e*&r Notifications remade to match classic Flux
 
 ## &dClickGUI
 &a+&r OG Dropdown mode
@@ -58,22 +58,25 @@
 &a+&r HighJump with Rewound mode, which launches during long falls
 &e*&r Blink Boost now speeds up the game timer instead of boosting your movement speed
 &e*&r Rewound Blink now slows down like normal Rewound
-&e*&r Rewound Airwalk is slightly faster with no launch damage
+&e*&r Rewound Airwalk no longer damages you on launch
 &c-&r Fly blink chat messages
 
 ## &bScaffold
 &e*&r New Hypixel tower
 &e*&r New Rewound tower
 &a+&r Tower No Stop option for ConstantMotion
+&a+&r Auto Refill option takes blocks from your inventory when your hotbar runs out
 
 ## &5Player
 &e*&r Funnies is now a fake Watchdog visit that only you can see
 &a+&r InventoryCleaner potion limits
+&a+&r NoRotateSet module keeps your camera still when the server moves you
 &e*&r Disabler Rewound mode now has a short flight and damage packets
 &a+&r Disabler debug option
 
 ## &3Render
 &a+&r DamageCounter module
+&a+&r New capes: Germany, France, Serbia, Turkey, Witty Alien, Russia and Soviet Union
 &c-&r Reverse, Vanilla, Fixed, Spin, Screw, Poke and Swong animations
 
 ## &2Configs

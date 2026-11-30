@@ -9,7 +9,7 @@
   },
   "TargetStrafe": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "TargetStrafe",
     "settings": {
       "Range": 1.3,
@@ -30,7 +30,7 @@
       "Mode": "Switch",
       "Rotations": "Silent",
       "AutoBlock": "Rewound",
-      "Block Range": 4.4,
+      "Block Range": 6.0,
       "Block Hold ms": 50.0,
       "Block Lag": false,
       "Block Lag ms": 210.0,
@@ -96,6 +96,15 @@
       "Blocks Only": true
     }
   },
+  "FastEat": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "FastEat",
+    "settings": {
+      "Mode": "Timer",
+      "Timer Speed": 1.2
+    }
+  },
   "Hitboxes": {
     "key": 0,
     "toggled": false,
@@ -112,13 +121,14 @@
     "settings": {
       "Theme 1": "0.98888886,0.8,1.0",
       "Theme 2": "0.54444444,0.8,1.0",
-      "Font": "Verdana",
-      "Color Mode": "Rainbow",
+      "Font": "Minecraft",
+      "Color Mode": "Gradient",
       "HUD Mode": "Remix",
       "Watermark": "Exhibition",
-      "ArrayList": "Exhibition",
-      "TabGUI": "Exhibition",
-      "Lowercase ArrayList": true
+      "ArrayList": "Novoline",
+      "Suffix": "[ ]",
+      "TabGUI": "Autumn",
+      "Lowercase ArrayList": false
     }
   },
   "ClickGUIModule": {
@@ -131,10 +141,10 @@
   },
   "Fullbright": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Fullbright",
     "settings": {
-      "Mode": "Gamma"
+      "Mode": "NightVision"
     }
   },
   "ESP": {
@@ -159,7 +169,7 @@
     "toggled": true,
     "displayName": "Cape",
     "settings": {
-      "Mode": "Saturn"
+      "Mode": "France"
     }
   },
   "Notifications": {
@@ -172,10 +182,10 @@
   },
   "Ambience": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Ambience",
     "settings": {
-      "Time": "Night"
+      "Time": "Sunset"
     }
   },
   "ChestESP": {
@@ -192,7 +202,7 @@
     "toggled": false,
     "displayName": "Speed",
     "settings": {
-      "Mode": "Rewound",
+      "Mode": "Rewound B",
       "Speed Boost": 1.0,
       "Rewound Speed": 1.0,
       "Speed Potion": false,
@@ -202,6 +212,11 @@
       "Low Hop Drop 1": 0.0,
       "Low Hop Drop 2": 0.19,
       "Low Hop Glide": true,
+      "Auto Jump": true,
+      "Timer": true,
+      "Ground Speed": true,
+      "Border Jump": true,
+      "Adapt Stairs": false,
       "Reset": false
     }
   },
@@ -210,11 +225,13 @@
     "toggled": false,
     "displayName": "Fly",
     "settings": {
-      "Mode": "Rewound Blink",
+      "Mode": "Rewound",
       "Horizontal Speed": 2.0,
       "Vertical Speed": 1.8,
       "Anti-kick": false,
       "Rewound Speed": 1.0,
+      "Fast": true,
+      "Bow Timer": 0.5,
       "Blink Boost": 1.6,
       "Blink Delay s": 2.0,
       "Blink Length s": 0.2,
@@ -225,7 +242,7 @@
   },
   "LongJump": {
     "key": 23,
-    "toggled": true,
+    "toggled": false,
     "displayName": "LongJump",
     "settings": {
       "Mode": "Rewound",
@@ -255,8 +272,11 @@
     "toggled": true,
     "displayName": "AntiVoid",
     "settings": {
-      "Mode": "Blink",
-      "Fall Distance": 4.0
+      "Mode": "Flag",
+      "Fall Distance": 4.0,
+      "Blink Delay": 10.0,
+      "On Scaffold": false,
+      "Ticks Delay": 8.0
     }
   },
   "Phase": {
@@ -301,7 +321,8 @@
     "toggled": true,
     "displayName": "Step",
     "settings": {
-      "Mode": "NCP"
+      "Mode": "NCP",
+      "Timer": 0.35
     }
   },
   "ACDebug": {
@@ -329,7 +350,8 @@
     "displayName": "Disabler",
     "settings": {
       "Mode": "Rewound",
-      "Debug": true
+      "Debug": true,
+      "No Validation": true
     }
   },
   "Probe": {
@@ -409,7 +431,7 @@
   },
   "Fucker": {
     "key": 49,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Fucker",
     "settings": {
       "Mode": "Normal",
@@ -487,7 +509,7 @@
     "toggled": true,
     "displayName": "BlockCounter",
     "settings": {
-      "Mode": "Modern",
+      "Mode": "Exhibition",
       "X": 608.0,
       "Y": 574.0
     }
@@ -503,9 +525,9 @@
     "toggled": true,
     "displayName": "TargetHUD",
     "settings": {
-      "Mode": "Exhibition",
-      "X": 748.0,
-      "Y": 415.0
+      "Mode": "Autumn",
+      "X": 715.0,
+      "Y": 417.0
     }
   },
   "Playtime": {
@@ -525,12 +547,12 @@
     "toggled": true,
     "displayName": "Animations",
     "settings": {
-      "Mode": "Exhi Swong",
+      "Mode": "Exhi Swank",
       "Scale": 0.9,
       "X": 1.0,
       "Y": 0.9,
       "Z": 1.0,
-      "Swing Speed": 3.0,
+      "Swing Speed": 2.0,
       "Block X": 0.0,
       "Block Y": 0.0,
       "Block Z": 0.0
@@ -549,12 +571,27 @@
     "settings": {
       "Mode": "Rewound",
       "Game": "Skywars",
-      "Skywars Mode": "SoloNormal",
+      "Skywars Mode": "SoloInsane",
       "Bedwars Mode": "Solo",
       "Auto Queue": true,
       "Play Delay": 40.0,
       "Kill GG": true,
       "GG Delay": 10.0
+    }
+  },
+  "NoRotateSet": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "NoRotateSet",
+    "settings": {}
+  },
+  "AntiCheat": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "AntiCheat",
+    "settings": {
+      "Speed Check": true,
+      "Fly Check": true
     }
   },
   "HighJump": {
@@ -580,6 +617,7 @@
       "Tower": true,
       "Tower Mode": "ConstantMotion",
       "Tower No Stop": false,
+      "Auto Refill": true,
       "KeepY": false,
       "Visual Rotations": true,
       "Silent Swing": true,
@@ -587,7 +625,10 @@
       "Snap Speed": 60.0,
       "Timer": 1.15,
       "Downward": true,
-      "SafeWalk": true
+      "SafeWalk": true,
+      "Expand": false,
+      "Expand Length": 1.0,
+      "Keep Rotation": false
     }
   },
   "ChineseHat": {
@@ -604,13 +645,13 @@
   },
   "ItemPhysics": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "ItemPhysics",
     "settings": {}
   },
   "MusicHUD": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "MusicHUD",
     "settings": {
       "X": 549.0,

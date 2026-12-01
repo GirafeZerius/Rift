@@ -20,7 +20,7 @@
   },
   "KillAura": {
     "key": 19,
-    "toggled": true,
+    "toggled": false,
     "displayName": "KillAura",
     "settings": {
       "CPS Min": 10.0,
@@ -101,7 +101,7 @@
     "toggled": false,
     "displayName": "FastEat",
     "settings": {
-      "Mode": "Timer",
+      "Mode": "Rewound",
       "Timer Speed": 1.2
     }
   },
@@ -166,10 +166,10 @@
   },
   "Cape": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Cape",
     "settings": {
-      "Mode": "France"
+      "Mode": "Witty Alien"
     }
   },
   "Notifications": {
@@ -560,7 +560,7 @@
     "toggled": true,
     "displayName": "Animations",
     "settings": {
-      "Mode": "Exhi Swong",
+      "Mode": "Smooth",
       "Scale": 0.9,
       "X": 1.0,
       "Y": 0.9,
@@ -573,7 +573,7 @@
   },
   "NoJumpDelay": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "NoJumpDelay",
     "settings": {}
   },

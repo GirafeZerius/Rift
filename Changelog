@@ -1,4 +1,49 @@
-# &#55FFFF&lLumen v1.60
+# &#55FFFF&lLumen v1.6.5
+
+## &6New in 1.6.5
+&a+&r See the new sections below
+
+## &#7C6CFFModern Style
+&a+&r Modern ClickGUI with the Lumen logo, module cards and animated switches
+&a+&r Modern ArrayList, TabGUI and Watermark
+
+## &cAutumn Style
+&a+&r Autumn TargetHUD
+&a+&r Autumn TabGUI with a settings column
+
+## &eHUD and Menu Updates
+&a+&r Random color mode gives each category its own ArrayList color
+&a+&r Suffix styles for the ArrayList, such as [ ] and ( )
+&a+&r Exhibition BlockCounter mode
+&e*&r TargetHUD follows your window size and stays on screen
+&a+&r Welcome line on the main menu
+
+## &dNew Animations
+&a+&r Spin, Swirl, Tap, Whack, UpDown and Thrust
+&a+&r Tap2, Tap3, Slide2, Scale, Leaked, Ninja and Down
+
+## &9Fly and Movement Updates
+&a+&r Rewound Fly Fast option with a short quick start
+&a+&r Fake Block fly mode puts glass under you that only you can see
+&a+&r Air Jump fly mode
+&a+&r Disable on Flag option on Fly and other movement modules
+&c*&r AntiVoid no longer gets in the way of LongJump
+&c*&r AntiVoid Blink lets go if you stay on the ground at an edge
+
+## &bScaffold Updates
+&a+&r Expand with an adjustable length
+&a+&r Keep Rotation faces the way you are expanding
+&a+&r Expand works with Downward
+
+## &5Player Updates
+&a+&r AntiCheat module warns you about suspicious players, only in your chat
+&a+&r ACDebug packet controls with the .ac command
+
+## &aConfigs and Servers
+&a+&r .config load archmc
+&e*&r Loading a config no longer changes your keybinds
+&a+&r Rewound, Hypixel and ArchMC are added to your server list if missing
+
 
 ## &6New in 1.60
 &a+&r Novoline ClickGUI and ArrayList

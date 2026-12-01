@@ -30,20 +30,20 @@
       "Mode": "Switch",
       "Rotations": "Silent",
       "AutoBlock": "Universal",
-      "Block Range": 4.2,
+      "Block Range": 3.6,
       "Block Hold ms": 50.0,
       "Block Lag": false,
       "Block Lag ms": 210.0,
       "Visual Rotations": true,
       "MoveFix": true,
       "MoveFix Mode": "Chill",
-      "KeepSprint": "Universal",
+      "KeepSprint": "Off",
       "Raycast": false
     }
   },
   "Teams": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Teams",
     "settings": {}
   },
@@ -149,7 +149,7 @@
   },
   "ESP": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "ESP",
     "settings": {
       "Color": "0.0,1.0,1.0",
@@ -296,7 +296,7 @@
     "toggled": true,
     "displayName": "NoSlow",
     "settings": {
-      "Mode": "Vanilla",
+      "Mode": "Grim",
       "Sword": true,
       "Bow": true,
       "Potions": false,
@@ -536,7 +536,7 @@
     "toggled": true,
     "displayName": "TargetHUD",
     "settings": {
-      "Mode": "Exhibition",
+      "Mode": "Remix",
       "X": 733.0,
       "Y": 379.0,
       "Screen Width": 1280.0,

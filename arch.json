@@ -273,7 +273,7 @@
   },
   "AntiVoid": {
     "key": 0,
-    "toggled": true,
+    "toggled": false,
     "displayName": "AntiVoid",
     "settings": {
       "Mode": "Blink",
@@ -464,8 +464,8 @@
     "settings": {
       "Min Delay": 0.0,
       "Max Delay": 80.0,
-      "Open Inv Only": false,
-      "Drop Trash": true,
+      "Open Inv Only": true,
+      "Drop Trash": false,
       "Clean Dupes": true,
       "Auto Armor": true,
       "Sort Hotbar": true,

@@ -1,6 +1,28 @@
-# &#55FFFF&lLumen v1.6.6
+# &#55FFFF&lLumen Content Update V2
 
-## &6New in 1.6.6
+## &bScaffold
+&a+&r RewoundInfinite tower mode, with Tower Rest and Moving Tower Rest speed sliders
+&e*&r Expand is locked at 0.6 on rewound.cc and pauses while you tower
+&e*&r Jump Boost switches the tower to Vanilla until the effect ends
+&e*&r Speed stands down while you tower
+
+## &9Movement
+&a+&r Fly View Bobbing option
+&a+&r NoSlow NCP Item Speed slider
+&e*&r Rewound Low Hop reworked
+&e*&r HighJump has a Max Bounce Damage limit
+&e*&r NoFall Rewound is now called Rewound-Semi
+
+## &dVisuals
+&a+&r Lumen TargetHUD style
+&a+&r Notification when you join rewound.cc
+&e*&r TabGUI follows the HUD Font setting
+
+## &cFixes
+&c*&r NoSlow NCP should no longer cancel eating golden apples
+&c*&r AutoTool should no longer swap your sword for a shovel mid-fight
+
+## &6Lumen v1.6.6
 &a+&r LowFire module lowers the burning overlay so it no longer fills your screen
 &a+&r Stop Watch module counts from joining a world and reports to chat or a file
 &a+&r .vclip command moves you up or down by a number of blocks

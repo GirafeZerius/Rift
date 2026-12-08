@@ -18,9 +18,20 @@
       "Render": true
     }
   },
+  "Bot": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Bot",
+    "settings": {
+      "Allowed Modules": "KillAura,LongJump,Scaffold",
+      "Search Range": 120.0,
+      "Fly Distance": 150.0,
+      "Close Distance": 20.0
+    }
+  },
   "KillAura": {
     "key": 19,
-    "toggled": true,
+    "toggled": false,
     "displayName": "KillAura",
     "settings": {
       "CPS Min": 14.0,
@@ -38,7 +49,26 @@
       "MoveFix": false,
       "MoveFix Mode": "Chill",
       "KeepSprint": "Normal",
-      "Raycast": false
+      "Raycast": false,
+      "Through Walls": true,
+      "Attack Type": "Regular",
+      "Target ESP": "Box"
+    }
+  },
+  "InfiniteAura": {
+    "key": 38,
+    "toggled": false,
+    "displayName": "Infinite-Aura",
+    "settings": {
+      "Range": 120.0,
+      "CPS": 1.0,
+      "Targets": 1.0,
+      "Players": true,
+      "Animals/Monsters": false,
+      "Anti-Bot": true,
+      "Invisible": true,
+      "No Swing": false,
+      "Disable on Flag": false
     }
   },
   "Teams": {
@@ -101,7 +131,6 @@
     "toggled": false,
     "displayName": "FastEat",
     "settings": {
-      "Mode": "Timer",
       "Timer Speed": 1.2
     }
   },
@@ -121,11 +150,12 @@
     "settings": {
       "Theme 1": "0.98888886,0.8,1.0",
       "Theme 2": "0.54444444,0.8,1.0",
-      "Font": "Minecraft",
+      "Font": "Verdana",
       "Color Mode": "Gradient",
+      "Hide Modules": "Render,Scripts",
       "HUD Mode": "Remix",
       "Watermark": "Exhibition",
-      "ArrayList": "Novoline",
+      "ArrayList": "Exhibition",
       "Suffix": "[ ]",
       "TabGUI": "Autumn",
       "Lowercase ArrayList": false
@@ -145,6 +175,14 @@
     "displayName": "Fullbright",
     "settings": {
       "Mode": "NightVision"
+    }
+  },
+  "LowFire": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "LowFire",
+    "settings": {
+      "Lower": 0.3
     }
   },
   "ESP": {
@@ -207,17 +245,20 @@
       "Rewound Speed": 1.0,
       "Speed Potion": false,
       "Potion Level": 2.0,
-      "Low Hop": false,
-      "Low Hop Tick": 8.0,
-      "Low Hop Drop 1": 0.0,
-      "Low Hop Drop 2": 0.19,
-      "Low Hop Glide": true,
+      "Low Hop": true,
+      "B Low Hop": true,
+      "First Slow": false,
+      "Fast Fall": true,
+      "Strafe Fix": true,
+      "Steps": 40.3,
+      "Vel Boost": 0.5,
       "Auto Jump": true,
       "Timer": true,
       "Ground Speed": true,
       "Border Jump": true,
       "Adapt Stairs": false,
-      "Reset": false
+      "Reset": false,
+      "Disable on Flag": false
     }
   },
   "Fly": {
@@ -229,6 +270,7 @@
       "Horizontal Speed": 2.0,
       "Vertical Speed": 1.8,
       "Anti-kick": false,
+      "View Bobbing": true,
       "Rewound Speed": 1.0,
       "Fast": true,
       "Bow Timer": 0.5,
@@ -237,7 +279,8 @@
       "Blink Length s": 0.2,
       "Blink Whole Flight": true,
       "Blink Time Text": true,
-      "Pearl Fly Time s": 2.0
+      "Pearl Fly Time s": 2.0,
+      "Disable on Flag": true
     }
   },
   "LongJump": {
@@ -256,7 +299,8 @@
       "Glide": 1.0,
       "Timer": 1.0,
       "Damage": true,
-      "Auto Disable": true
+      "Auto Disable": true,
+      "Disable on Flag": false
     }
   },
   "NoFall": {
@@ -264,7 +308,52 @@
     "toggled": true,
     "displayName": "NoFall",
     "settings": {
-      "Mode": "Rewound"
+      "Mode": "Rewound-Semi",
+      "Disable on Flag": false
+    }
+  },
+  "BoatFly": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "BoatFly",
+    "settings": {
+      "Speed": 1.0,
+      "Vertical Speed": 0.5
+    }
+  },
+  "ClickTP": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ClickTP",
+    "settings": {
+      "Range": 120.0
+    }
+  },
+  "FastBreak": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "FastBreak",
+    "settings": {
+      "Break At": 0.75,
+      "No Hit Delay": true
+    }
+  },
+  "Timer": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Timer",
+    "settings": {
+      "Speed": 10.0,
+      "Only When Moving": false
+    }
+  },
+  "Blink": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Blink",
+    "settings": {
+      "Max Time s": 20.0,
+      "Pulse": false
     }
   },
   "AntiVoid": {
@@ -293,10 +382,12 @@
     "displayName": "NoSlow",
     "settings": {
       "Mode": "NCP",
+      "NCP Item Speed": 1.0,
       "Sword": true,
       "Bow": true,
       "Potions": true,
-      "Delay Jump": true
+      "Delay Jump": true,
+      "Disable on Flag": false
     }
   },
   "Spider": {
@@ -305,15 +396,17 @@
     "displayName": "Spider",
     "settings": {
       "Mode": "Normal",
-      "Rotations": "Silent"
+      "Rotations": "Silent",
+      "Disable on Flag": false
     }
   },
   "Jesus": {
     "key": 0,
-    "toggled": true,
+    "toggled": false,
     "displayName": "Jesus",
     "settings": {
-      "Mode": "Basic"
+      "Mode": "Basic",
+      "Disable on Flag": false
     }
   },
   "Step": {
@@ -322,7 +415,8 @@
     "displayName": "Step",
     "settings": {
       "Mode": "NCP",
-      "Timer": 0.35
+      "Timer": 0.35,
+      "Disable on Flag": false
     }
   },
   "ACDebug": {
@@ -335,7 +429,13 @@
       "Log Every Tick": false,
       "Velocity": true,
       "Transactions": false,
-      "History Ticks": 20.0
+      "History Ticks": 20.0,
+      "Cancel Out": "",
+      "Pause Out": "",
+      "Cancel In": "",
+      "Pause In": "",
+      "Freeze": "",
+      "Release Ticks": 20.0
     }
   },
   "Funnies": {
@@ -344,14 +444,28 @@
     "displayName": "Funnies",
     "settings": {}
   },
+  "ClientSpoofer": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Client Spoofer",
+    "settings": {
+      "Client": "Lunar"
+    }
+  },
+  "StopWatch": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Stop Watch",
+    "settings": {
+      "Output": "Both"
+    }
+  },
   "Disabler": {
     "key": 24,
     "toggled": false,
     "displayName": "Disabler",
     "settings": {
-      "Mode": "Rewound",
-      "Debug": true,
-      "No Validation": true
+      "Mode": "Rewound TP"
     }
   },
   "Probe": {
@@ -390,7 +504,8 @@
       "Mode": "Normal",
       "ClickGUI": true,
       "Allow Rotating": true,
-      "Sprint": true
+      "Sprint": true,
+      "Disable on Flag": false
     }
   },
   "FastLadder": {
@@ -400,7 +515,8 @@
     "settings": {
       "Mode": "Timer",
       "Motion Y": 0.42,
-      "Timer": 4.4
+      "Timer": 4.4,
+      "Disable on Flag": false
     }
   },
   "Velocity": {
@@ -431,7 +547,7 @@
   },
   "Fucker": {
     "key": 49,
-    "toggled": true,
+    "toggled": false,
     "displayName": "Fucker",
     "settings": {
       "Mode": "Normal",
@@ -495,7 +611,11 @@
       "Min Delay": 30.0,
       "Max Delay": 60.0,
       "Check Title": false,
-      "InvMove": false
+      "InvMove": false,
+      "Chest Aura": false,
+      "Aura Range": 3.0,
+      "Aura Delay": 300.0,
+      "Through Walls": false
     }
   },
   "NoFov": {
@@ -525,9 +645,11 @@
     "toggled": true,
     "displayName": "TargetHUD",
     "settings": {
-      "Mode": "Autumn",
+      "Mode": "Lumen",
       "X": 715.0,
-      "Y": 417.0
+      "Y": 417.0,
+      "Screen Width": 1280.0,
+      "Screen Height": 685.0
     }
   },
   "Playtime": {
@@ -547,12 +669,12 @@
     "toggled": true,
     "displayName": "Animations",
     "settings": {
-      "Mode": "Exhi Swank",
-      "Scale": 0.9,
+      "Mode": "Slide",
+      "Scale": 0.5,
       "X": 1.0,
       "Y": 0.9,
       "Z": 1.0,
-      "Swing Speed": 2.0,
+      "Swing Speed": 3.0,
       "Block X": 0.0,
       "Block Y": 0.0,
       "Block Z": 0.0
@@ -600,7 +722,9 @@
     "displayName": "HighJump",
     "settings": {
       "Mode": "Rewound",
-      "Motion": 1.23
+      "Motion": 1.23,
+      "Max Bounce Damage": 4.0,
+      "Disable on Flag": false
     }
   },
   "Scaffold": {
@@ -615,20 +739,23 @@
       "KillAura": false,
       "Spoof": true,
       "Tower": true,
-      "Tower Mode": "ConstantMotion",
+      "Tower Mode": "RewoundInfinite",
       "Tower No Stop": false,
+      "Tower Rest": 0.0,
+      "Moving Tower Rest": 3.0,
       "Auto Refill": true,
-      "KeepY": false,
+      "KeepY": true,
       "Visual Rotations": true,
       "Silent Swing": true,
       "Predictive": true,
       "Snap Speed": 60.0,
-      "Timer": 1.15,
+      "Timer": 1.1,
       "Downward": true,
       "SafeWalk": true,
-      "Expand": false,
-      "Expand Length": 1.0,
-      "Keep Rotation": false
+      "Expand": true,
+      "Expand Length": 0.6,
+      "Keep Rotation": true,
+      "Scaffold While Inventory": true
     }
   },
   "ChineseHat": {

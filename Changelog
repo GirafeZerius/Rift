@@ -1,4 +1,16 @@
-# &#55FFFF&lLumen Content Update V2
+# &#55FFFF&lLumen Content Update V2 - v1.6.7
+
+## &aNew
+&a+&r Infinite-Aura hits players from long range
+&a+&r BoatFly module
+&a+&r ClickTP module: right-click a block with an empty hand to teleport onto it
+&a+&r FastBreak module
+&a+&r .teleport command takes you to a player by name
+&a+&r Disabler Rewound TP teleports you to the nearest player
+&a+&r Disabler Rewound-Boat gets you out of your boat and shows when the 5 second window starts and ends
+&a+&r Speed Rewound B has a low hop option
+&e*&r InventoryCleaner keeps your boats while Rewound-Boat is on
+&c-&r Disabler Rewound and Watchdog Timer modes removed
 
 ## &bScaffold
 &a+&r RewoundInfinite tower mode, with Tower Rest and Moving Tower Rest speed sliders

@@ -31,7 +31,7 @@
   },
   "KillAura": {
     "key": 19,
-    "toggled": false,
+    "toggled": true,
     "displayName": "KillAura",
     "settings": {
       "CPS Min": 14.0,
@@ -39,7 +39,8 @@
       "Reach": 4.1,
       "Rot Speed": 180.0,
       "Mode": "Switch",
-      "Rotations": "Silent",
+      "Rotations": "Strict",
+      "Attack at Feet": true,
       "AutoBlock": "Rewound",
       "Block Range": 6.0,
       "Block Hold ms": 50.0,
@@ -52,7 +53,7 @@
       "Raycast": false,
       "Through Walls": true,
       "Attack Type": "Regular",
-      "Target ESP": "Box"
+      "Target ESP": "None"
     }
   },
   "InfiniteAura": {
@@ -151,13 +152,13 @@
       "Theme 1": "0.98888886,0.8,1.0",
       "Theme 2": "0.54444444,0.8,1.0",
       "Font": "Verdana",
-      "Color Mode": "Gradient",
-      "Hide Modules": "Render,Scripts",
-      "HUD Mode": "Remix",
-      "Watermark": "Exhibition",
-      "ArrayList": "Exhibition",
+      "Color Mode": "Single",
+      "Hide Modules": "Scripts",
+      "HUD Mode": "Standard",
+      "Watermark": "Clean",
+      "ArrayList": "Clean",
       "Suffix": "[ ]",
-      "TabGUI": "Autumn",
+      "TabGUI": "None",
       "Lowercase ArrayList": false
     }
   },
@@ -166,7 +167,7 @@
     "toggled": false,
     "displayName": "ClickGUI",
     "settings": {
-      "Mode": "OldFlux"
+      "Mode": "Lumen1"
     }
   },
   "Fullbright": {
@@ -182,7 +183,7 @@
     "toggled": true,
     "displayName": "LowFire",
     "settings": {
-      "Lower": 0.3
+      "Lower": 0.6
     }
   },
   "ESP": {
@@ -207,15 +208,15 @@
     "toggled": true,
     "displayName": "Cape",
     "settings": {
-      "Mode": "France"
+      "Mode": "Germany"
     }
   },
   "Notifications": {
     "key": 0,
-    "toggled": true,
+    "toggled": false,
     "displayName": "Notifications",
     "settings": {
-      "Mode": "Exhibition"
+      "Mode": "OldFlux"
     }
   },
   "Ambience": {
@@ -228,10 +229,10 @@
   },
   "ChestESP": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "ChestESP",
     "settings": {
-      "Color": "0.12,1.0,1.0",
+      "Color": "0.12,0.0,1.0",
       "Range": 60.0
     }
   },
@@ -246,12 +247,11 @@
       "Speed Potion": false,
       "Potion Level": 2.0,
       "Low Hop": true,
-      "B Low Hop": true,
+      "B Low Hop": false,
       "First Slow": false,
       "Fast Fall": true,
       "Strafe Fix": true,
-      "Steps": 40.3,
-      "Vel Boost": 0.5,
+      "Vel Boost": 1.0,
       "Auto Jump": true,
       "Timer": true,
       "Ground Speed": true,
@@ -267,12 +267,20 @@
     "displayName": "Fly",
     "settings": {
       "Mode": "Rewound",
-      "Horizontal Speed": 2.0,
+      "Semi-Fast": true,
+      "Airwalk Debug": false,
+      "Start Timer": 2.45,
+      "Start Timer s": 0.7,
+      "Still Timer": 1.25,
+      "Horizontal Speed": 2.5,
       "Vertical Speed": 1.8,
       "Anti-kick": false,
       "View Bobbing": true,
       "Rewound Speed": 1.0,
-      "Fast": true,
+      "Fast": false,
+      "Fast2": true,
+      "Boost Blink": false,
+      "Boost Blink Seconds": 0.7,
       "Bow Timer": 0.5,
       "Blink Boost": 1.6,
       "Blink Delay s": 2.0,
@@ -540,14 +548,14 @@
     "toggled": false,
     "displayName": "Backtrack",
     "settings": {
-      "Range": 3.5,
-      "Delay": 200.0,
+      "Range": 8.0,
+      "Delay": 50.0,
       "ESP": true
     }
   },
   "Fucker": {
     "key": 49,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Fucker",
     "settings": {
       "Mode": "Normal",
@@ -629,9 +637,19 @@
     "toggled": true,
     "displayName": "BlockCounter",
     "settings": {
-      "Mode": "Exhibition",
+      "Mode": "Clean",
       "X": 608.0,
       "Y": 574.0
+    }
+  },
+  "FlyDecoration": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Fly Decoration",
+    "settings": {
+      "Mount": "Ender Dragon",
+      "Height Offset": 0.0,
+      "Only While Flying": true
     }
   },
   "Chams": {
@@ -640,27 +658,33 @@
     "displayName": "Chams",
     "settings": {}
   },
+  "RotationDesync": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Rotation Desync",
+    "settings": {}
+  },
   "TargetHUD": {
     "key": 0,
     "toggled": true,
     "displayName": "TargetHUD",
     "settings": {
-      "Mode": "Lumen",
-      "X": 715.0,
-      "Y": 417.0,
+      "Mode": "Clean",
+      "X": 825.0,
+      "Y": 412.0,
       "Screen Width": 1280.0,
       "Screen Height": 685.0
     }
   },
   "Playtime": {
     "key": 0,
-    "toggled": true,
+    "toggled": false,
     "displayName": "Playtime",
     "settings": {}
   },
   "ServerInfo": {
     "key": 0,
-    "toggled": true,
+    "toggled": false,
     "displayName": "ServerInfo",
     "settings": {}
   },
@@ -669,10 +693,10 @@
     "toggled": true,
     "displayName": "Animations",
     "settings": {
-      "Mode": "Slide",
-      "Scale": 0.5,
+      "Mode": "Table",
+      "Scale": 1.0,
       "X": 1.0,
-      "Y": 0.9,
+      "Y": 1.0,
       "Z": 1.0,
       "Swing Speed": 3.0,
       "Block X": 0.0,
@@ -722,8 +746,8 @@
     "displayName": "HighJump",
     "settings": {
       "Mode": "Rewound",
-      "Motion": 1.23,
-      "Max Bounce Damage": 4.0,
+      "Motion": 3.62,
+      "Max Bounce Damage": 5.0,
       "Disable on Flag": false
     }
   },
@@ -749,18 +773,18 @@
       "Silent Swing": true,
       "Predictive": true,
       "Snap Speed": 60.0,
-      "Timer": 1.1,
+      "Timer": 1.25,
       "Downward": true,
       "SafeWalk": true,
-      "Expand": true,
-      "Expand Length": 0.6,
+      "Expand": false,
+      "Expand Length": 1.0,
       "Keep Rotation": true,
       "Scaffold While Inventory": true
     }
   },
   "ChineseHat": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "ChineseHat",
     "settings": {
       "Color": "0.8,0.2,0.2",
@@ -781,8 +805,8 @@
     "toggled": true,
     "displayName": "MusicHUD",
     "settings": {
-      "X": 549.0,
-      "Y": 40.0
+      "X": 533.0,
+      "Y": 36.0
     }
   },
   "MusicPlayer": {

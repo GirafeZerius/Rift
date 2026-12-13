@@ -1,3 +1,29 @@
+# &#55FFFF&lLumen v1.6.9
+
+## &dNew Styles
+&a+&r Sensation ClickGUI, ArrayList, TargetHUD, watermarks, notifications and block animation
+&a+&r Clean ClickGUI, ArrayList, TargetHUD, watermark and BlockCounter
+&a+&r Sight ArrayList, TargetHUD and BlockCounter
+
+## &dVisuals
+&a+&r Fly Decoration module: fly on an ender dragon or a ghast that only you can see
+&e*&r The ArrayList now pushes the scoreboard down instead of covering it
+&e*&r MusicHUD redesigned
+&c*&r China Hat no longer glitches with Rotation Desync
+&c-&r Two animations that copied others
+
+## &9Movement
+&a+&r Rewound Airwalk Semi-Fast option
+&a+&r Rewound Airwalk debug sliders for start and still timer boosts
+&e*&r Grim NoSlow reworked
+
+## &cCombat
+&a+&r Velocity GrimReduce mode
+
+## &bMusic
+&e*&r Music now comes through the Lumen server, with your PC as a backup
+&c*&r Skipping songs quickly no longer stops the new one
+
 # &#55FFFF&lLumen v1.6.8
 
 ## &dVisuals

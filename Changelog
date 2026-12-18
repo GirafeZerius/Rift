@@ -1,3 +1,40 @@
+# &#55FFFF&lLumen v1.7.0
+
+## &dAutoPlay
+&a+&r New Game Alert: a notification when AutoPlay sends you to a new game
+&a+&r On Rewound it runs /watchdog optin for you once per join and shows "Anticheat detected!" instead of the server's reply
+&a+&r Hide Annoyances option: hides [GLOBAL] messages and the /watchdog optin reply, with a "Ran command." notification
+
+## &cCombat
+&a+&r KillAura Scaffold option: keeps attacking while Scaffold is on
+&e*&r Bot rebuilt: plans a real path to players, walks round walls, digs through blocks and bridges gaps with Scaffold
+&e*&r Bot only uses Fly or LongJump when there is no way on foot, and rests between flights
+&a+&r Bot Loot First option: opens the chests around you at the start of a game
+&e*&r Disabler Rewound TP skips your teammates (Skip Teammates option)
+
+## &bChestStealer
+&a+&r Progress Bar option: loots behind a bar instead of showing the chest
+&a+&r AntiDesync option: waits for refused clicks and takes the item again
+&a+&r Open Delay and Close Delay options
+&c*&r Looting no longer takes over your mouse
+
+## &9Movement
+&a+&r Fly Safe Damage option (Rewound, Rewound Blink): stand still behind a 2 second bar, with no jumping, before the fly damage
+&e*&r On Rewound, Speed hands over to Fly when you land and takes back over after
+&c*&r AntiVoid no longer gives fall damage with NoFall Rewound-Semi
+&c*&r Scaffold AntiDesync removes blocks the server never placed
+
+## &dVisuals
+&a+&r Movable HUD parts (TargetHUD, BlockCounter, MusicHUD, VideoHUD) show at ClickGUI brightness and drag smoothly
+&a+&r VideoHUD can be resized by dragging its bottom right corner
+&e*&r The Safe Damage and ChestStealer bars follow your TargetHUD style
+&a+&r Exhi Swong block animation is back
+&a+&r Rewound ban screen: "You need to tweak your settings."
+
+## &aOther
+&a+&r Safety module: turns off KillAura, Infinite-Aura and InventoryCleaner when you enter a new world
+&e*&r Rewound is also found from the tab list, and rewound.xyz counts
+&c*&r .faketime now stays set between sessions
 # &#55FFFF&lLumen v1.6.9
 
 ## &dNew Styles

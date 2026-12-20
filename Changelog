@@ -1,3 +1,24 @@
+# &#55FFFF&lLumen v1.7.1
+
+## &dAccounts
+&a+&r Log in with your Lumen account in the game; Lumen remembers you on that PC for 6 hours, then asks again
+&a+&r Lumen players see each other: a purple (account) tag by their name, and "Welcome, <account>" on the main menu
+&e*&r A ban, revoke or reset while you play closes the game with a notice; short connection drops and VPNs are fine
+&a+&r AntiSniff closes the game when a traffic sniffer or debugger is found
+
+## &dVisuals
+&a+&r Tenacity-style TargetHUDs: Tenacity, Old Tenacity, Rise, Akrien and Novoline
+&a+&r NewExhibition TargetHUD with a 3D model, health segments, armor and held item
+&a+&r Tenacity ArrayList; Tenasense and Neverlose watermarks; a TabGUI that follows the Tenasense watermark
+&a+&r Tenacity BlockCounter and Tenacity Nametags style
+&a+&r ESP Among Us mode: every player is a crewmate
+&e*&r New login screen with the main menu background
+
+## &bChestStealer
+&a+&r Silent Steal option: loots with nothing drawn, no chest and no bar
+
+## &aOther
+&e*&r Scripts can no longer reach files outside Lumen
 # &#55FFFF&lLumen v1.7.0
 
 ## &dAutoPlay

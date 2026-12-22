@@ -1,3 +1,34 @@
+# &#55FFFF&lLumen v1.7.3
+
+## &dLauncher
+&a+&r Redesigned launcher, with a second Intent style under Settings > Launcher style
+&a+&r LiquidBounce Nextgen (26.3), which picks up new releases by itself
+&a+&r LiquidBounce Legacy b100 (1.8.9)
+&a+&r Exhibition client
+&a+&r Sigma 5 now comes as 1.8-new, with no Sigma account needed
+
+## &dHUD
+&a+&r Drag the Watermark, TabGUI, ArrayList, info and BPS lines from chat or the ClickGUI, with snapping; right click puts one back
+&a+&r The ArrayList can sit on the left side of the screen
+&c*&r A moved ArrayList no longer stops you placing the scoreboard under it
+
+## &cRewound
+&a+&r Phase Rewound mode
+&e*&r With KillAura on in Scaffold, you keep bridging and Scaffold snaps only to place while KillAura has a target
+
+## &aOther
+&c*&r Fixed garbled symbols in some text
+&e*&r Removed the Scaffold While Inventory chat warning
+
+
+## &dConfigs
+&a+&r .config share gives you a code for your config; anyone loads it with .config load CODE
+&a+&r Lumen marketplace on Discord (/marketplace): get scripts checked by an AI for safety, and shared configs
+
+## &cFixes
+&c*&r Fixed the Alt Manager crashing
+&c*&r Alts now load reliably after a restart
+
 # &#55FFFF&lLumen v1.7.1
 
 ## &dAccounts

@@ -32,7 +32,7 @@
   },
   "KillAura": {
     "key": 19,
-    "toggled": true,
+    "toggled": false,
     "displayName": "KillAura",
     "settings": {
       "CPS Min": 14.0,
@@ -252,7 +252,7 @@
   },
   "Speed": {
     "key": 45,
-    "toggled": true,
+    "toggled": false,
     "displayName": "Speed",
     "settings": {
       "Mode": "Rewound B",
@@ -423,7 +423,7 @@
   },
   "Jesus": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Jesus",
     "settings": {
       "Mode": "Dolphin",
@@ -586,7 +586,7 @@
   },
   "InventoryCleaner": {
     "key": 36,
-    "toggled": true,
+    "toggled": false,
     "displayName": "InventoryCleaner",
     "settings": {
       "Min Delay": 60.0,

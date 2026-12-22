@@ -1,332 +1,875 @@
-# &#55FFFF&lLumen v1.7.3
-
-## &dLauncher
-&a+&r Redesigned launcher, with a second Intent style under Settings > Launcher style
-&a+&r LiquidBounce Nextgen (26.3), which picks up new releases by itself
-&a+&r LiquidBounce Legacy b100 (1.8.9)
-&a+&r Exhibition client
-&a+&r Sigma 5 now comes as 1.8-new, with no Sigma account needed
-
-## &dHUD
-&a+&r Drag the Watermark, TabGUI, ArrayList, info and BPS lines from chat or the ClickGUI, with snapping; right click puts one back
-&a+&r The ArrayList can sit on the left side of the screen
-&c*&r A moved ArrayList no longer stops you placing the scoreboard under it
-
-## &cRewound
-&a+&r Phase Rewound mode
-&e*&r With KillAura on in Scaffold, you keep bridging and Scaffold snaps only to place while KillAura has a target
-
-## &aOther
-&c*&r Fixed garbled symbols in some text
-&e*&r Removed the Scaffold While Inventory chat warning
-
-
-## &dConfigs
-&a+&r .config share gives you a code for your config; anyone loads it with .config load CODE
-&a+&r Lumen marketplace on Discord (/marketplace): get scripts checked by an AI for safety, and shared configs
-
-## &cFixes
-&c*&r Fixed the Alt Manager crashing
-&c*&r Alts now load reliably after a restart
-
-# &#55FFFF&lLumen v1.7.1
-
-## &dAccounts
-&a+&r Log in with your Lumen account in the game; Lumen remembers you on that PC for 6 hours, then asks again
-&a+&r Lumen players see each other: a purple (account) tag by their name, and "Welcome, <account>" on the main menu
-&e*&r A ban, revoke or reset while you play closes the game with a notice; short connection drops and VPNs are fine
-&a+&r AntiSniff closes the game when a traffic sniffer or debugger is found
-
-## &dVisuals
-&a+&r Tenacity-style TargetHUDs: Tenacity, Old Tenacity, Rise, Akrien and Novoline
-&a+&r NewExhibition TargetHUD with a 3D model, health segments, armor and held item
-&a+&r Tenacity ArrayList; Tenasense and Neverlose watermarks; a TabGUI that follows the Tenasense watermark
-&a+&r Tenacity BlockCounter and Tenacity Nametags style
-&a+&r ESP Among Us mode: every player is a crewmate
-&e*&r New login screen with the main menu background
-
-## &bChestStealer
-&a+&r Silent Steal option: loots with nothing drawn, no chest and no bar
-
-## &aOther
-&e*&r Scripts can no longer reach files outside Lumen
-# &#55FFFF&lLumen v1.7.0
-
-## &dAutoPlay
-&a+&r New Game Alert: a notification when AutoPlay sends you to a new game
-&a+&r On Rewound it runs /watchdog optin for you once per join and shows "Anticheat detected!" instead of the server's reply
-&a+&r Hide Annoyances option: hides [GLOBAL] messages and the /watchdog optin reply, with a "Ran command." notification
-
-## &cCombat
-&a+&r KillAura Scaffold option: keeps attacking while Scaffold is on
-&e*&r Bot rebuilt: plans a real path to players, walks round walls, digs through blocks and bridges gaps with Scaffold
-&e*&r Bot only uses Fly or LongJump when there is no way on foot, and rests between flights
-&a+&r Bot Loot First option: opens the chests around you at the start of a game
-&e*&r Disabler Rewound TP skips your teammates (Skip Teammates option)
-
-## &bChestStealer
-&a+&r Progress Bar option: loots behind a bar instead of showing the chest
-&a+&r AntiDesync option: waits for refused clicks and takes the item again
-&a+&r Open Delay and Close Delay options
-&c*&r Looting no longer takes over your mouse
-
-## &9Movement
-&a+&r Fly Safe Damage option (Rewound, Rewound Blink): stand still behind a 2 second bar, with no jumping, before the fly damage
-&e*&r On Rewound, Speed hands over to Fly when you land and takes back over after
-&c*&r AntiVoid no longer gives fall damage with NoFall Rewound-Semi
-&c*&r Scaffold AntiDesync removes blocks the server never placed
-
-## &dVisuals
-&a+&r Movable HUD parts (TargetHUD, BlockCounter, MusicHUD, VideoHUD) show at ClickGUI brightness and drag smoothly
-&a+&r VideoHUD can be resized by dragging its bottom right corner
-&e*&r The Safe Damage and ChestStealer bars follow your TargetHUD style
-&a+&r Exhi Swong block animation is back
-&a+&r Rewound ban screen: "You need to tweak your settings."
-
-## &aOther
-&a+&r Safety module: turns off KillAura, Infinite-Aura and InventoryCleaner when you enter a new world
-&e*&r Rewound is also found from the tab list, and rewound.xyz counts
-&c*&r .faketime now stays set between sessions
-# &#55FFFF&lLumen v1.6.9
-
-## &dNew Styles
-&a+&r Sensation ClickGUI, ArrayList, TargetHUD, watermarks, notifications and block animation
-&a+&r Clean ClickGUI, ArrayList, TargetHUD, watermark and BlockCounter
-&a+&r Sight ArrayList, TargetHUD and BlockCounter
-
-## &dVisuals
-&a+&r Fly Decoration module: fly on an ender dragon or a ghast that only you can see
-&e*&r The ArrayList now pushes the scoreboard down instead of covering it
-&e*&r MusicHUD redesigned
-&c*&r China Hat no longer glitches with Rotation Desync
-&c-&r Two animations that copied others
-
-## &9Movement
-&a+&r Rewound Airwalk Semi-Fast option
-&a+&r Rewound Airwalk debug sliders for start and still timer boosts
-&e*&r Grim NoSlow reworked
-
-## &cCombat
-&a+&r Velocity GrimReduce mode
-
-## &bMusic
-&e*&r Music now comes through the Lumen server, with your PC as a backup
-&c*&r Skipping songs quickly no longer stops the new one
-
-# &#55FFFF&lLumen v1.6.8
-
-## &dVisuals
-&a+&r Astolfo style for the TabGUI and ArrayList
-&a+&r Astolfo TargetHUD style
-&a+&r ClickGUI modes Sidebar, Lumen1 and Lumen2
-&a+&r Rotation Desync module: a blue ghost shows the rotations the server has while your model keeps yours
-
-## &cCombat
-&a+&r KillAura Strict rotations with an Attack at Feet option
-
-# &#55FFFF&lLumen Content Update V2 - v1.6.7
-
-## &aNew
-&a+&r Infinite-Aura hits players from long range
-&a+&r BoatFly module
-&a+&r ClickTP module: right-click a block with an empty hand to teleport onto it
-&a+&r FastBreak module
-&a+&r .teleport command takes you to a player by name
-&a+&r Disabler Rewound TP teleports you to the nearest player
-&a+&r Disabler Rewound-Boat gets you out of your boat and shows when the 5 second window starts and ends
-&a+&r Speed Rewound B has a low hop option
-&e*&r InventoryCleaner keeps your boats while Rewound-Boat is on
-&c-&r Disabler Rewound and Watchdog Timer modes removed
-
-## &bScaffold
-&a+&r RewoundInfinite tower mode, with Tower Rest and Moving Tower Rest speed sliders
-&e*&r Expand is locked at 0.6 on rewound.cc and pauses while you tower
-&e*&r Jump Boost switches the tower to Vanilla until the effect ends
-&e*&r Speed stands down while you tower
-
-## &9Movement
-&a+&r Fly View Bobbing option
-&a+&r NoSlow NCP Item Speed slider
-&e*&r Rewound Low Hop reworked
-&e*&r HighJump has a Max Bounce Damage limit
-&e*&r NoFall Rewound is now called Rewound-Semi
-
-## &dVisuals
-&a+&r Lumen TargetHUD style
-&a+&r Notification when you join rewound.cc
-&e*&r TabGUI follows the HUD Font setting
-
-## &cFixes
-&c*&r NoSlow NCP should no longer cancel eating golden apples
-&c*&r AutoTool should no longer swap your sword for a shovel mid-fight
-
-## &6Lumen v1.6.6
-&a+&r LowFire module lowers the burning overlay so it no longer fills your screen
-&a+&r Stop Watch module counts from joining a world and reports to chat or a file
-&a+&r .vclip command moves you up or down by a number of blocks
-&a+&r Scaffold While Inventory option, with a warning outside rewound.cc
-&a+&r KillAura Target ESP with Box, Ring and Platform styles
-&a+&r KillAura Attack Type: Regular, Hit Select and 1.9+
-&a+&r ChestAura option in ChestStealer
-&a+&r Timer, Blink and Bot modules
-&a+&r Christmas main menu theme
-&a+&r Sigma styles and Client Spoofer
-&e*&r Rewound AC notification now says movement checks are off for 5 seconds, then that they are back
-&e*&r FastEat is now a simple timer speed option
-&c*&r AntiVoid's own rescue no longer turns Fly off as a flag
-&c*&r ClickGUI accent colours follow the HUD colour mode in every style
-&c*&r Connection and kick details are written to your log to help find join problems
-
-## &6Lumen v1.6.5
-
-## &#7C6CFFModern Style
-&a+&r Modern ClickGUI with the Lumen logo, module cards and animated switches
-&a+&r Modern ArrayList, TabGUI and Watermark
-
-## &cAutumn Style
-&a+&r Autumn TargetHUD
-&a+&r Autumn TabGUI with a settings column
-
-## &eHUD and Menu Updates
-&a+&r Random color mode gives each category its own ArrayList color
-&a+&r Suffix styles for the ArrayList, such as [ ] and ( )
-&a+&r Exhibition BlockCounter mode
-&e*&r TargetHUD follows your window size and stays on screen
-&a+&r Welcome line on the main menu
-
-## &dNew Animations
-&a+&r Spin, Swirl, Tap, Whack, UpDown and Thrust
-&a+&r Tap2, Tap3, Slide2, Scale, Leaked, Ninja and Down
-
-## &9Fly and Movement Updates
-&a+&r Rewound Fly Fast option with a short quick start
-&a+&r Fake Block fly mode puts glass under you that only you can see
-&a+&r Air Jump fly mode
-&a+&r Disable on Flag option on Fly and other movement modules
-&c*&r AntiVoid no longer gets in the way of LongJump
-&c*&r AntiVoid Blink lets go if you stay on the ground at an edge
-
-## &bScaffold Updates
-&a+&r Expand with an adjustable length
-&a+&r Keep Rotation faces the way you are expanding
-&a+&r Expand works with Downward
-
-## &5Player Updates
-&a+&r AntiCheat module warns you about suspicious players, only in your chat
-&a+&r ACDebug packet controls with the .ac command
-
-## &aConfigs and Servers
-&a+&r .config load archmc
-&e*&r Loading a config no longer changes your keybinds
-&a+&r Rewound, Hypixel and ArchMC are added to your server list if missing
-
-
-## &6New in 1.60
-&a+&r Novoline ClickGUI and ArrayList
-&a+&r 26.3 support through updated Via libraries
-&a+&r Collide and Rewound Bow fly modes
-&a+&r Rewound Bow tells you it is meant for The Pit
-&a+&r Rewound B speed with Adapt Stairs
-&a+&r Legit Step mode
-&a+&r AntiVoid Blink and Flag modes
-&a+&r FastEat module
-&a+&r Rewound SkyWars notifications
-&a+&r .friend and .unfriend, and KillAura leaves friends alone
-&a+&r Second menu song, picked at random each launch
-&e*&r Rewound Airwalk is back to its earlier speed
-
-## &#4286F5Flux Style
-&a+&r ClickGUI mode with category icons
-&a+&r ArrayList mode
-&a+&r TargetHUD mode
-&a+&r Watermark mode
-&a+&r TabGUI mode
-&a+&r Animation modes
-
-## &#CC4DC6Exhibition Style
-&a+&r ClickGUI mode with category icons
-&a+&r ArrayList mode
-&a+&r TargetHUD mode
-&a+&r Watermark mode
-&a+&r TabGUI mode
-&e*&r ArrayList and TabGUI follow your HUD colors, including Rainbow and Gradient
-
-## &#BA46C8Old Flux Style
-&a+&r Classic Flux ClickGUI with one column per category
-&a+&r Color picker and new buttons, checkboxes and sliders
-&a+&r Same size at every GUI scale
-&e*&r Notifications remade to match classic Flux
-
-## &dClickGUI
-&a+&r OG Dropdown mode
-&c*&r Mode and settings now save after a restart
-
-## &eHUD
-&a+&r Minecraft font option
-&a+&r .clientname adds your own text to the watermark
-
-## &eMain Menu
-&a+&r Changelog window in the top left
-&a+&r Scroll it with the mouse wheel
-&a+&r Color codes for changelog text
-&a+&r Backup changelog if the download fails
-&a+&r Status row in the bottom left
-&a+&r Menu music with an on/off button
-&a+&r Lumen logo
-
-## &bScripting &7(WIP)
-&a+&r JavaScript modules with their own settings
-&a+&r Scripts tab in the ClickGUI
-&a+&r .scripts folder, reload and list
-&a+&r Example script and API guide
-&e*&r Only run scripts you trust
-
-## &aAutoPlay
-&e*&r AutoHypixel is now called AutoPlay
-&a+&r Rewound and Hypixel modes
-&a+&r Says gg for each kill
-&a+&r Queues the next SkyWars game when one player is left
-&a+&r BedWars queue options
-
-## &9Movement
-&a+&r Jesus with Basic, Dolphin and AAC modes
-&a+&r HighJump with Rewound mode, which launches during long falls
-&e*&r Blink Boost now speeds up the game timer instead of boosting your movement speed
-&e*&r Rewound Blink now slows down like normal Rewound
-&e*&r Rewound Airwalk no longer damages you on launch
-&c-&r Fly blink chat messages
-
-## &bScaffold
-&e*&r New Hypixel tower
-&e*&r New Rewound tower
-&a+&r Tower No Stop option for ConstantMotion
-&a+&r Auto Refill option takes blocks from your inventory when your hotbar runs out
-
-## &5Player
-&e*&r Funnies is now a fake Watchdog visit that only you can see
-&a+&r InventoryCleaner potion limits
-&a+&r NoRotateSet module keeps your camera still when the server moves you
-&e*&r Disabler Rewound mode now has a short flight and damage packets
-&a+&r Disabler debug option
-
-## &3Render
-&a+&r DamageCounter module
-&a+&r New capes: Germany, France, Serbia, Turkey, Witty Alien, Russia and Soviet Union
-&c-&r Reverse, Vanilla, Fixed, Spin, Screw, Poke and Swong animations
-
-## &2Configs
-&a+&r .config load rewound and .config load hypixel
-&a+&r .config list shows your configs and the online ones
-
-## &bOther
-&a+&r Lumen launcher for Windows
-&a+&r ViaVersion, ViaBackwards and ViaRewind
-
-## &6Changes
-&e*&r The client is now called &#55FFFF&lLumen
-
-## &cFixes
-&c*&r AntiVoid fix for getting stuck hanging in the void
-&c*&r Fixed the thin lines between ClickGUI rows
-&c*&r Fixed SafeWalk stopping view bobbing and footstep sounds
-&c*&r Fixed eating being cancelled by inventory and slot switching
+{
+  "Sprint": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Sprint",
+    "settings": {
+      "Mode": "Omni"
+    }
+  },
+  "TargetStrafe": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "TargetStrafe",
+    "settings": {
+      "Range": 1.3,
+      "Hold Jump": true,
+      "Only Speed/Fly": true,
+      "Render": true
+    }
+  },
+  "Bot": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Bot",
+    "settings": {
+      "Allowed Modules": "KillAura,Fly,LongJump,Scaffold",
+      "Search Range": 120.0,
+      "Fly Distance": 150.0,
+      "Close Distance": 20.0,
+      "Loot First": true
+    }
+  },
+  "KillAura": {
+    "key": 19,
+    "toggled": true,
+    "displayName": "KillAura",
+    "settings": {
+      "CPS Min": 14.0,
+      "CPS Max": 16.0,
+      "Reach": 4.7,
+      "Rot Speed": 180.0,
+      "Mode": "Switch",
+      "Rotations": "Strict",
+      "Attack at Feet": true,
+      "AutoBlock": "Rewound",
+      "Block Range": 6.0,
+      "Block Hold ms": 50.0,
+      "Block Lag": false,
+      "Block Lag ms": 210.0,
+      "Visual Rotations": true,
+      "MoveFix": false,
+      "MoveFix Mode": "Chill",
+      "KeepSprint": "Normal",
+      "Raycast": false,
+      "Through Walls": true,
+      "Scaffold": true,
+      "Attack Type": "Regular",
+      "Target ESP": "None"
+    }
+  },
+  "InfiniteAura": {
+    "key": 38,
+    "toggled": false,
+    "displayName": "Infinite-Aura",
+    "settings": {
+      "Range": 120.0,
+      "CPS": 1.0,
+      "Targets": 1.0,
+      "Players": true,
+      "Animals/Monsters": false,
+      "Anti-Bot": true,
+      "Invisible": true,
+      "No Swing": false,
+      "Disable on Flag": false
+    }
+  },
+  "Teams": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Teams",
+    "settings": {}
+  },
+  "AntiBot": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "AntiBot",
+    "settings": {
+      "Tab List": true,
+      "Zero Ping": false,
+      "Same Name": true,
+      "Invalid Name": false,
+      "No Armor": true
+    }
+  },
+  "AutoClicker": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "AutoClicker",
+    "settings": {
+      "Min CPS": 8.0,
+      "Max CPS": 12.0
+    }
+  },
+  "AimAssist": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "AimAssist",
+    "settings": {
+      "Range": 4.5,
+      "FOV": 60.0,
+      "Speed": 8.0
+    }
+  },
+  "Criticals": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Criticals",
+    "settings": {
+      "Mode": "Packet",
+      "Hurt Time": 10.0
+    }
+  },
+  "FastPlace": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "FastPlace",
+    "settings": {
+      "Delay": 1.0,
+      "Blocks Only": true
+    }
+  },
+  "FastEat": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "FastEat",
+    "settings": {
+      "Timer Speed": 1.2
+    }
+  },
+  "Hitboxes": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Hitboxes",
+    "settings": {
+      "Size": 0.1,
+      "Show Hitbox": true
+    }
+  },
+  "HUD": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "HUD",
+    "settings": {
+      "Theme 1": "0.98888886,0.8,1.0",
+      "Theme 2": "0.54444444,0.8,1.0",
+      "Font": "Verdana",
+      "Color Mode": "Rainbow",
+      "Hide Modules": "Scripts",
+      "HUD Mode": "Standard",
+      "Watermark": "Sensation",
+      "ArrayList": "Exhibition",
+      "Suffix": "[ ]",
+      "TabGUI": "Autumn",
+      "Lowercase ArrayList": false,
+      "Watermark Offset X": 0.0,
+      "Watermark Offset Y": 0.0,
+      "TabGUI Offset X": 0.0,
+      "TabGUI Offset Y": 0.0,
+      "ArrayList Offset X": 0.0,
+      "ArrayList Offset Y": 0.0,
+      "Info Offset X": 0.0,
+      "Info Offset Y": 0.0,
+      "BPS Offset X": 0.0,
+      "BPS Offset Y": 0.0
+    }
+  },
+  "ClickGUIModule": {
+    "key": 54,
+    "toggled": false,
+    "displayName": "ClickGUI",
+    "settings": {
+      "Mode": "Lumen1"
+    }
+  },
+  "Fullbright": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Fullbright",
+    "settings": {
+      "Mode": "NightVision"
+    }
+  },
+  "LowFire": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "LowFire",
+    "settings": {
+      "Lower": 0.6
+    }
+  },
+  "ESP": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ESP",
+    "settings": {
+      "Color": "0.18181819,1.0,1.0",
+      "Mode": "2D Box"
+    }
+  },
+  "Nametags": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Nametags",
+    "settings": {
+      "Size": "V-Small",
+      "Style": "Standard"
+    }
+  },
+  "Cape": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Cape",
+    "settings": {
+      "Mode": "Ergin"
+    }
+  },
+  "Notifications": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Notifications",
+    "settings": {
+      "Mode": "Exhibition",
+      "New Game Alert": true
+    }
+  },
+  "Ambience": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Ambience",
+    "settings": {
+      "Time": "Night"
+    }
+  },
+  "ChestESP": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ChestESP",
+    "settings": {
+      "Color": "1.0,0.0,1.0",
+      "Range": 60.0
+    }
+  },
+  "Speed": {
+    "key": 45,
+    "toggled": true,
+    "displayName": "Speed",
+    "settings": {
+      "Mode": "Rewound B",
+      "Speed Boost": 1.0,
+      "Rewound Speed": 1.0,
+      "Speed Potion": true,
+      "Potion Level": 1.0,
+      "Low Hop": false,
+      "B Low Hop": false,
+      "First Slow": false,
+      "Fast Fall": true,
+      "Strafe Fix": true,
+      "Vel Boost": 1.0,
+      "Auto Jump": true,
+      "Timer": true,
+      "Ground Speed": true,
+      "Border Jump": true,
+      "Adapt Stairs": false,
+      "Reset": false,
+      "Disable on Flag": false
+    }
+  },
+  "Fly": {
+    "key": 34,
+    "toggled": false,
+    "displayName": "Fly",
+    "settings": {
+      "Mode": "Rewound",
+      "Safe Damage": false,
+      "Semi-Fast": true,
+      "Airwalk Debug": false,
+      "Start Timer": 2.45,
+      "Start Timer s": 0.7,
+      "Still Timer": 1.25,
+      "Horizontal Speed": 2.5,
+      "Vertical Speed": 1.8,
+      "Anti-kick": false,
+      "View Bobbing": true,
+      "Rewound Speed": 1.0,
+      "Fast": false,
+      "Fast2": true,
+      "Bow Timer": 0.5,
+      "Blink Boost": 1.6,
+      "Blink Delay s": 2.0,
+      "Blink Length s": 0.2,
+      "Blink Whole Flight": true,
+      "Blink Time Text": true,
+      "Pearl Fly Time s": 2.0,
+      "Disable on Flag": true
+    }
+  },
+  "LongJump": {
+    "key": 23,
+    "toggled": false,
+    "displayName": "LongJump",
+    "settings": {
+      "Mode": "Rewound",
+      "Speed": 0.8,
+      "Height": 0.42,
+      "JumpHeight": 0.73,
+      "StartBoost": 2.0,
+      "PeakBoost": 1.7,
+      "ExtraBoost": 1.65,
+      "Decay": 75.0,
+      "Glide": 1.0,
+      "Timer": 1.0,
+      "Damage": true,
+      "Auto Disable": true,
+      "Disable on Flag": false
+    }
+  },
+  "NoFall": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "NoFall",
+    "settings": {
+      "Mode": "Rewound-Semi",
+      "Disable on Flag": false
+    }
+  },
+  "BoatFly": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "BoatFly",
+    "settings": {
+      "Speed": 1.0,
+      "Vertical Speed": 0.5
+    }
+  },
+  "ClickTP": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ClickTP",
+    "settings": {
+      "Range": 120.0
+    }
+  },
+  "FastBreak": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "FastBreak",
+    "settings": {
+      "Break At": 0.75,
+      "No Hit Delay": true
+    }
+  },
+  "Timer": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Timer",
+    "settings": {
+      "Speed": 10.0,
+      "Only When Moving": false
+    }
+  },
+  "Blink": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Blink",
+    "settings": {
+      "Max Time s": 20.0,
+      "Pulse": false
+    }
+  },
+  "AntiVoid": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "AntiVoid",
+    "settings": {
+      "Mode": "Flag",
+      "Fall Distance": 4.0,
+      "Blink Delay": 10.0,
+      "On Scaffold": false,
+      "Ticks Delay": 8.0
+    }
+  },
+  "Phase": {
+    "key": 22,
+    "toggled": false,
+    "displayName": "Phase",
+    "settings": {
+      "Mode": "Rewound"
+    }
+  },
+  "NoSlow": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "NoSlow",
+    "settings": {
+      "Mode": "NCP",
+      "NCP Item Speed": 1.0,
+      "Sword": true,
+      "Bow": true,
+      "Potions": true,
+      "Delay Jump": true,
+      "Disable on Flag": false
+    }
+  },
+  "Spider": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Spider",
+    "settings": {
+      "Mode": "Normal",
+      "Rotations": "Silent",
+      "Disable on Flag": false
+    }
+  },
+  "Jesus": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Jesus",
+    "settings": {
+      "Mode": "Dolphin",
+      "Disable on Flag": false
+    }
+  },
+  "Step": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Step",
+    "settings": {
+      "Mode": "NCP",
+      "Timer": 0.35,
+      "Disable on Flag": false
+    }
+  },
+  "ACDebug": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ACDebug",
+    "settings": {
+      "Chat": true,
+      "Log File": true,
+      "Log Every Tick": false,
+      "Velocity": true,
+      "Transactions": false,
+      "History Ticks": 20.0,
+      "Cancel Out": "",
+      "Pause Out": "",
+      "Cancel In": "",
+      "Pause In": "",
+      "Freeze": "",
+      "Release Ticks": 20.0
+    }
+  },
+  "Funnies": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Funnies",
+    "settings": {}
+  },
+  "ClientSpoofer": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Client Spoofer",
+    "settings": {
+      "Client": "Lunar"
+    }
+  },
+  "StopWatch": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Stop Watch",
+    "settings": {
+      "Output": "Both"
+    }
+  },
+  "Disabler": {
+    "key": 24,
+    "toggled": false,
+    "displayName": "Disabler",
+    "settings": {
+      "Mode": "Rewound TP",
+      "Skip Teammates": true
+    }
+  },
+  "Probe": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Probe",
+    "settings": {
+      "Test": "Baseline",
+      "Seconds": 5.0,
+      "Rate (pkts/s)": 80.0
+    }
+  },
+  "MoveProbe": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "MoveProbe",
+    "settings": {
+      "Start Delay (s)": 8.0,
+      "Speed": true,
+      "Bhop": true,
+      "Timer": true,
+      "Jump": true,
+      "Hover": true,
+      "Rise": true,
+      "Glide": true,
+      "LongJump": true,
+      "NoSlow": true,
+      "BackSprint": true
+    }
+  },
+  "InventoryMove": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "InventoryMove",
+    "settings": {
+      "Mode": "Normal",
+      "ClickGUI": true,
+      "Allow Rotating": true,
+      "Sprint": true,
+      "Disable on Flag": false
+    }
+  },
+  "FastLadder": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "FastLadder",
+    "settings": {
+      "Mode": "Timer",
+      "Motion Y": 0.42,
+      "Timer": 4.4,
+      "Disable on Flag": false
+    }
+  },
+  "Velocity": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Velocity",
+    "settings": {
+      "Mode": "Normal",
+      "Horizontal": 0.0,
+      "Vertical": 0.0
+    }
+  },
+  "AutoTool": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "AutoTool",
+    "settings": {}
+  },
+  "BackTrack": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Backtrack",
+    "settings": {
+      "Range": 8.0,
+      "Delay": 50.0,
+      "ESP": true
+    }
+  },
+  "Fucker": {
+    "key": 49,
+    "toggled": false,
+    "displayName": "Fucker",
+    "settings": {
+      "Mode": "Blatant",
+      "Range": 4.5,
+      "Path Range": 32.0,
+      "Rotations": "Silent",
+      "Movement Correction": false,
+      "Swing": true,
+      "Outline": true,
+      "KillAura": false,
+      "Ignore Own Bed": false,
+      "Color": "0.0,1.0,1.0"
+    }
+  },
+  "InventoryCleaner": {
+    "key": 36,
+    "toggled": true,
+    "displayName": "InventoryCleaner",
+    "settings": {
+      "Min Delay": 60.0,
+      "Max Delay": 80.0,
+      "Open Inv Only": false,
+      "Drop Trash": true,
+      "Clean Dupes": true,
+      "Auto Armor": true,
+      "Sort Hotbar": true,
+      "Simulate Inv": false,
+      "Limit Potions": true,
+      "Max Healing": 6.0,
+      "Max Regen": 2.0,
+      "Max Speed": 2.0,
+      "Max Strength": 2.0,
+      "Max Jump": 1.0,
+      "Max Fire Res": 1.0,
+      "Max Other": 2.0
+    }
+  },
+  "AutoPot": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "AutoPot",
+    "settings": {
+      "Health": 15.0,
+      "Delay": 100.0,
+      "Only Ground": true,
+      "Regeneration": true,
+      "Speed": true,
+      "Jump Boost": false,
+      "Strength": true,
+      "Fire Resistance": false,
+      "Splash": true,
+      "Drink": true,
+      "From Inventory": true
+    }
+  },
+  "ChestStealer": {
+    "key": 37,
+    "toggled": true,
+    "displayName": "ChestStealer",
+    "settings": {
+      "Min Delay": 0.0,
+      "Max Delay": 0.0,
+      "Check Title": false,
+      "InvMove": true,
+      "Progress Bar": false,
+      "Silent Steal": false,
+      "AntiDesync": true,
+      "Open Delay": false,
+      "Close Delay": false,
+      "Chest Aura": false,
+      "Aura Range": 3.0,
+      "Aura Delay": 300.0,
+      "Through Walls": false
+    }
+  },
+  "NoFov": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "NoFov",
+    "settings": {}
+  },
+  "BlockCounter": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "BlockCounter",
+    "settings": {
+      "Mode": "Exhibition",
+      "X": 608.0,
+      "Y": 574.0
+    }
+  },
+  "FlyDecoration": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Fly Decoration",
+    "settings": {
+      "Mount": "Ender Dragon",
+      "Height Offset": 0.0,
+      "Only While Flying": true
+    }
+  },
+  "Chams": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Chams",
+    "settings": {}
+  },
+  "RotationDesync": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Rotation Desync",
+    "settings": {}
+  },
+  "TargetHUD": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "TargetHUD",
+    "settings": {
+      "Mode": "Old Tenacity",
+      "X": 770.0,
+      "Y": 400.0,
+      "Screen Width": 1280.0,
+      "Screen Height": 685.0
+    }
+  },
+  "Playtime": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "Playtime",
+    "settings": {}
+  },
+  "ServerInfo": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ServerInfo",
+    "settings": {}
+  },
+  "Animations": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Animations",
+    "settings": {
+      "Mode": "Exhi Swang",
+      "Scale": 1.0,
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0,
+      "Swing Speed": 3.0,
+      "Block X": 0.0,
+      "Block Y": 0.0,
+      "Block Z": 0.0
+    }
+  },
+  "NoJumpDelay": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "NoJumpDelay",
+    "settings": {}
+  },
+  "AutoPlay": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "AutoPlay",
+    "settings": {
+      "Mode": "Rewound",
+      "Game": "Skywars",
+      "Skywars Mode": "SoloInsane",
+      "Bedwars Mode": "Solo",
+      "Auto Queue": true,
+      "Play Delay": 40.0,
+      "Kill GG": true,
+      "GG Delay": 10.0,
+      "Hide Annoyances": true
+    }
+  },
+  "Safety": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "Safety",
+    "settings": {}
+  },
+  "NoRotateSet": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "NoRotateSet",
+    "settings": {}
+  },
+  "AntiCheat": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "AntiCheat",
+    "settings": {
+      "Speed Check": true,
+      "Fly Check": true
+    }
+  },
+  "HighJump": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "HighJump",
+    "settings": {
+      "Mode": "Rewound",
+      "Motion": 3.62,
+      "Max Bounce Damage": 5.0,
+      "Disable on Flag": false
+    }
+  },
+  "Scaffold": {
+    "key": 47,
+    "toggled": false,
+    "displayName": "Scaffold",
+    "settings": {
+      "Mode": "Normal",
+      "Rotations": "Telly",
+      "Movement Correction": false,
+      "Sprint": true,
+      "KillAura": false,
+      "AntiDesync": true,
+      "Spoof": true,
+      "Tower": true,
+      "Tower Mode": "RewoundInfinite",
+      "Tower No Stop": false,
+      "Tower Rest": 0.0,
+      "Moving Tower Rest": 3.0,
+      "Auto Refill": true,
+      "KeepY": false,
+      "Visual Rotations": true,
+      "Silent Swing": true,
+      "Predictive": true,
+      "Snap Speed": 60.0,
+      "Timer": 1.0,
+      "Downward": true,
+      "SafeWalk": true,
+      "Expand": true,
+      "Expand Length": 0.6,
+      "Keep Rotation": true,
+      "Scaffold While Inventory": true
+    }
+  },
+  "ChineseHat": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "ChineseHat",
+    "settings": {
+      "Color": "0.8,0.2,0.2",
+      "Radius": 0.6,
+      "Height": 0.3,
+      "Y Offset": 0.0,
+      "Rainbow": true
+    }
+  },
+  "ItemPhysics": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "ItemPhysics",
+    "settings": {}
+  },
+  "MusicHUD": {
+    "key": 0,
+    "toggled": true,
+    "displayName": "MusicHUD",
+    "settings": {
+      "X": 990.0,
+      "Y": 11.0
+    }
+  },
+  "VideoHUD": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "VideoHUD",
+    "settings": {
+      "X": 9.0,
+      "Y": 396.0,
+      "Size": 360.0
+    }
+  },
+  "MusicPlayer": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "MusicPlayer",
+    "settings": {}
+  },
+  "DamageCounter": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "DamageCounter",
+    "settings": {
+      "Players": true,
+      "Mobs": true,
+      "Duration": 1.5
+    }
+  },
+  "script:examplescript": {
+    "key": 0,
+    "toggled": false,
+    "displayName": "ExampleScript",
+    "settings": {
+      "Show Coords": true,
+      "X": 4.0,
+      "Y": 120.0
+    }
+  }
+}

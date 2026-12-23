@@ -39,7 +39,7 @@
       "CPS Max": 16.0,
       "Reach": 4.7,
       "Rot Speed": 180.0,
-      "Mode": "Multi",
+      "Mode": "Switch",
       "Rotations": "Strict",
       "Attack at Feet": true,
       "AutoBlock": "Rewound",
@@ -157,11 +157,21 @@
       "Color Mode": "Rainbow",
       "Hide Modules": "Scripts",
       "HUD Mode": "Standard",
-      "Watermark": "Exhibition",
+      "Watermark": "Sensation",
       "ArrayList": "Exhibition",
       "Suffix": "[ ]",
-      "TabGUI": "Exhibition",
-      "Lowercase ArrayList": false
+      "TabGUI": "Autumn",
+      "Lowercase ArrayList": false,
+      "Watermark Offset X": 0.0,
+      "Watermark Offset Y": 0.0,
+      "TabGUI Offset X": 0.0,
+      "TabGUI Offset Y": 0.0,
+      "ArrayList Offset X": 0.0,
+      "ArrayList Offset Y": 0.0,
+      "Info Offset X": 0.0,
+      "Info Offset Y": 0.0,
+      "BPS Offset X": 0.0,
+      "BPS Offset Y": 0.0
     }
   },
   "ClickGUIModule": {
@@ -202,7 +212,8 @@
     "toggled": true,
     "displayName": "Nametags",
     "settings": {
-      "Size": "V-Small"
+      "Size": "V-Small",
+      "Style": "Standard"
     }
   },
   "Cape": {
@@ -241,7 +252,7 @@
   },
   "Speed": {
     "key": 45,
-    "toggled": true,
+    "toggled": false,
     "displayName": "Speed",
     "settings": {
       "Mode": "Rewound B",
@@ -283,8 +294,6 @@
       "Rewound Speed": 1.0,
       "Fast": false,
       "Fast2": true,
-      "Boost Blink": false,
-      "Boost Blink Seconds": 0.7,
       "Bow Timer": 0.5,
       "Blink Boost": 1.6,
       "Blink Delay s": 2.0,
@@ -385,7 +394,7 @@
     "toggled": false,
     "displayName": "Phase",
     "settings": {
-      "Mode": "NCP"
+      "Mode": "Rewound"
     }
   },
   "NoSlow": {
@@ -414,7 +423,7 @@
   },
   "Jesus": {
     "key": 0,
-    "toggled": false,
+    "toggled": true,
     "displayName": "Jesus",
     "settings": {
       "Mode": "Dolphin",
@@ -625,7 +634,8 @@
       "Max Delay": 0.0,
       "Check Title": false,
       "InvMove": true,
-      "Progress Bar": true,
+      "Progress Bar": false,
+      "Silent Steal": false,
       "AntiDesync": true,
       "Open Delay": false,
       "Close Delay": false,
@@ -678,9 +688,9 @@
     "toggled": true,
     "displayName": "TargetHUD",
     "settings": {
-      "Mode": "Exhibition",
-      "X": 738.0,
-      "Y": 388.0,
+      "Mode": "Old Tenacity",
+      "X": 770.0,
+      "Y": 400.0,
       "Screen Width": 1280.0,
       "Screen Height": 685.0
     }
@@ -702,7 +712,7 @@
     "toggled": true,
     "displayName": "Animations",
     "settings": {
-      "Mode": "Exhi Swong",
+      "Mode": "Exhi Swang",
       "Scale": 1.0,
       "X": 1.0,
       "Y": 1.0,
@@ -773,7 +783,7 @@
     "displayName": "Scaffold",
     "settings": {
       "Mode": "Normal",
-      "Rotations": "Strict",
+      "Rotations": "Telly",
       "Movement Correction": false,
       "Sprint": true,
       "KillAura": false,
@@ -794,9 +804,9 @@
       "Downward": true,
       "SafeWalk": true,
       "Expand": true,
-      "Expand Length": 1.0,
+      "Expand Length": 0.6,
       "Keep Rotation": true,
-      "Scaffold While Inventory": false
+      "Scaffold While Inventory": true
     }
   },
   "ChineseHat": {

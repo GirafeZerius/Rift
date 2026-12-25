@@ -1,1 +1,27 @@
-
+# 0.1.2 | 25 Dec 2026
+## Added
++ Rewound Ground and Y-Port speed
++ DamageFast and DamageMax speed
++ Knockback Boost
++ Single, Switch and Multi KillAura
++ Vanilla AutoBlock
++ AutoShield
++ AutoTool
++ CubeCraft AutoPlay
++ Sentinel fly and disabler
++ Opal TargetHUD and Follow Target
++ Left hand Scaffold
++ Cookies tab in the Alt Manager
++ CubeCraft and Minemen Club configs
++ Main menu changelog
+## Changed
+* Rewound Bow fly is now Projectile
+* Rewound fly only turns on while on the ground
+* New Blink timer and Safe Damage look
+## Fixed
+- Hypixel and ConstantMotion towers
+- TargetHUD on Minemen Club
+- Rewound Pearl fly
+- LongJump not turning off
+- InvManager delay
+- Modules turning themselves off

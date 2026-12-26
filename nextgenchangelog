@@ -1,3 +1,36 @@
+# 0.1.5 | 26 Dec 2026
+## Added
++ Bedrock server support
++ Iris and Sodium shaders
++ Shader marketplace
++ 1.8 texture pack translator
++ Lumen Packs browser
++ Custom buttons and sliders in menus
+## Changed
+* AntiVoid takes over when fly gets no damage
+* .config split into .config (yours) and .onlineconfig (everybody's)
+## Fixed
+- MultiAura CPS on Rewound
+- InvManager sorting and armor on 1.8 servers
+
+# 0.1.4 | 25 Dec 2026
+## Added
++ Scaffold: Prediction rotations
++ Fly: Collide
++ Fly: Ghost Block
+## Removed
+- Collide speed
+
+# 0.1.3 | 25 Dec 2026
+## Added
++ FastLadder and Blink, Normal and Intave modes
++ Intave AutoBlock and Velocity
++ Fly: Verus
++ Collide and Verus speed
++ Motion Camera and NoHurtCam
+## Fixed
+- Motion Camera lagging while flying
+
 # 0.1.2 | 25 Dec 2026
 ## Added
 + Rewound Ground and Y-Port speed
